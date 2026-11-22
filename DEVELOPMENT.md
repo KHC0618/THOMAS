@@ -10,6 +10,10 @@ THOMAS의 공개 가능한 개발 이력을 시간 순서대로 기록한다.
 
 ## History
 
+### 2026-11-22
+
+- `Make THOMAS startup responsive for existing archives`
+
 ### 2026-11-20
 
 - `Bump THOMAS version to 0.13.0`
