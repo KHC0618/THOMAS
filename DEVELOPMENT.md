@@ -10,6 +10,87 @@ THOMAS의 공개 가능한 개발 이력을 시간 순서대로 기록한다.
 
 ## History
 
+### 2026-12-21
+
+- `Release THOMAS 0.17.1 with verified response model history and isolated AI failures`
+
+### 2026-12-20
+
+- `Release THOMAS 0.17.0 with ChatGPT, Codex and installed local model selection`
+- `Release THOMAS 0.16.0 and verify idle IPC checks before session reuse`
+
+### 2026-12-19
+
+- `Preserve long-running conversation context and trace response evidence`
+- `Retire stale deletion plans and enforce user limits on public reads and memory`
+
+### 2026-12-18
+
+- `Check source attribution and apply memory validity across responses and reasoning`
+
+### 2026-12-14
+
+- `Ground memory and dialogue in source evidence and isolate scripted scenarios`
+
+### 2026-12-13
+
+- `Streamline message interpretation and guard correction and memory control reviews`
+- `Choose between recorded judgments, clarification, inquiry and deeper reasoning`
+- `Ground ongoing work recaps in recorded evidence and flag later observations`
+
+### 2026-12-12
+
+- `Carry ongoing work across conversations and scheduled reviews`
+- `Integrate diagnostic evidence and fix Windows Core startup`
+- `Preserve request requirements and compare diagnostic hypotheses`
+- `Reduce bounded response calls and verify competing hypotheses`
+
+### 2026-12-11
+
+- `Separate selective cognition planning and resumed judgment evidence`
+- `Evaluate separating model proposals from Core state binding`
+- `Evaluate source-grounded reasoning across process restarts`
+- `Resume interrupted cognition with multiple retained sources`
+- `Resume interrupted cognition over retained inquiry evidence`
+- `Document problem-oriented cognition and add evaluation tools`
+- `Revalidate THOMAS judgments when their evidence changes`
+- `Add grounded task control and belief revision to THOMAS`
+
+### 2026-12-10
+
+- `Read images and scanned PDFs through native Windows OCR inside the isolated worker`
+- `Preserve document error codes across worker entry points and test the packaged parser in CI`
+- `Report the native error for a failing packaged OCR smoke fixture`
+- `Ship an isolated parser runtime and publish verified v0.15.1 assets`
+- `Exercise installed document isolation under a standard Windows user on CI`
+- `Verify staged release installers and existing client upgrades on hosted Windows`
+- `Preserve in-app updates and conversation continuity for v0.15.1`
+
+### 2026-12-08
+
+- `Improve conversational understanding and feedback for v0.15.0`
+
+### 2026-12-04
+
+- `Stop the fixture-owned Core without rediscovering a closing endpoint`
+
+### 2026-12-03
+
+- `Target the intended service method in delayed IPC tests`
+- `Improve reading and writing in the chat workspace for v0.14.2`
+
+### 2026-11-28
+
+- `Keep hosted release tests explicit and match the shipped article parser`
+- `Use the test account profile for Git and temporary files on hosted Windows`
+- `Launch the hosted Windows test process directly and report startup errors`
+- `Run hosted Windows verification from a non-interactive standard account`
+- `Fix update preflight for conversations with general responses in 0.14.1`
+
+### 2026-11-27
+
+- `Release THOMAS 0.14.0 with project-organized conversations and a writing-focused workspace`
+
 ### 2026-11-22
 
 - `Make THOMAS startup responsive for existing archives`
