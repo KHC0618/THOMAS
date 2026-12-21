@@ -12,6 +12,7 @@ THOMAS의 공개 가능한 개발 이력을 시간 순서대로 기록한다.
 
 ### 2026-12-21
 
+- `Add local desktop screen observation to THOMAS`
 - `Release THOMAS 0.17.1 with verified response model history and isolated AI failures`
 
 ### 2026-12-20
