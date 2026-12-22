@@ -10,6 +10,10 @@ THOMAS의 공개 가능한 개발 이력을 시간 순서대로 기록한다.
 
 ## History
 
+### 2026-12-22
+
+- `Integrate Windows desktop observations with THOMAS cognition and memory`
+
 ### 2026-12-21
 
 - `Add local desktop screen observation to THOMAS`
