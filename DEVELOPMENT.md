@@ -10,6 +10,10 @@ THOMAS의 공개 가능한 개발 이력을 시간 순서대로 기록한다.
 
 ## History
 
+### 2027-01-02
+
+- `Integrate THOMAS assignments, voice and shared reasoning with cognition`
+
 ### 2026-12-27
 
 - `Integrate permissioned tool execution and MCP connections into THOMAS`
